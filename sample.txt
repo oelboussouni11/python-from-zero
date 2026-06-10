@@ -1,0 +1,1 @@
+Python is fun. Python is powerful. Many people learn Python because Python is easy to read. Python helps with automation, data analysis, web development, and machine learning. When people start programming, Python is often the first language they choose. Python communities are large, and Python libraries are abundant.
