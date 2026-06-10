@@ -27,9 +27,16 @@ your choice:
     tasks.append(task)
   elif choice == "2":
     index_to_rmv = int(input("write the position of the task to remove: "))
-    del tasks[index_to_rmv - 1]
+    if 1 <= index_to_rmv <= len(tasks):
+        del tasks[index_to_rmv - 1]
+    else:
+        print("Invalid position.")
   elif choice == "3":
-    for task in tasks:
-      print(task)
-  else:
+    if len(tasks) == 0:
+        print("No tasks yet.")
+    for i, task in enumerate(tasks, start=1):
+        print(i, task)
+  elif choice == "4":
     break
+  else:
+      print("Invalid choice, try again.")
